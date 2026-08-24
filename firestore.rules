@@ -1,0 +1,20 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Web clients can read their own job documents (for Processing/Editor pages).
+    // The editor can also update resumeJson and provenance (but not status or uid).
+    // The processor and API use Admin SDK which bypasses these rules entirely.
+    match /jobs/{jobId} {
+      allow read: if request.auth != null && resource.data.uid == request.auth.uid;
+      allow update: if request.auth != null
+        && resource.data.uid == request.auth.uid
+        && request.resource.data.uid == resource.data.uid
+        && request.resource.data.status == resource.data.status;
+    }
+
+    // allowlist and all other collections are admin-only — deny browser access.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

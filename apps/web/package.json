@@ -1,0 +1,23 @@
+{
+  "name": "@resume/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@resume/renderer": "workspace:*",
+    "@resume/schema": "workspace:*",
+    "firebase": "^11.0.0",
+    "preact": "^10.25.4"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.8.2",
+    "typescript": "^7.0.2",
+    "vite": "^6.3.0"
+  }
+}

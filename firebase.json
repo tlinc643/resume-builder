@@ -1,0 +1,18 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "hosting": {
+    "public": "apps/web/dist",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "rewrites": [
+      {
+        "source": "/s/**",
+        "run": {
+          "serviceId": "resume-api",
+          "region": "us-central1"
+        }
+      }
+    ]
+  }
+}

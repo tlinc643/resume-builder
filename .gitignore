@@ -1,0 +1,22 @@
+node_modules/
+.obsidian/
+dist/
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Fixture PDFs contain real personal data (HANDOFF §11) — keep them local.
+fixtures/*.pdf
+# ...except the upstream synthetic samples, which are invented people and safe to
+# commit. Committing them makes step 3's regression suite reproducible.
+!fixtures/alice-whitfield.pdf
+!fixtures/bob-castellano.pdf
+
+# Terraform (steps 0-1)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example

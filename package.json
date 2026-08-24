@@ -1,0 +1,21 @@
+{
+  "name": "resume-builder",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@11.20.0",
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "@google/genai": "^2.16.0",
+    "@resume/schema": "workspace:*",
+    "tsx": "^4.23.11",
+    "typescript": "^7.0.2"
+  }
+}

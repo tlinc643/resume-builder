@@ -1,0 +1,122 @@
+{
+  "basics": {
+    "name": "Dr. Ingrid Halvorsen",
+    "headline": "Associate Professor of Atmospheric Science",
+    "email": "i.halvorsen@example.ac.uk",
+    "phone": null,
+    "location": { "city": "Bristol", "region": null, "country": "United Kingdom" },
+    "summary": "Research on mesoscale convective systems and their representation in regional climate models.",
+    "links": [
+      { "type": "orcid", "label": "ORCID", "url": "https://orcid.org/0000-0002-1825-0097" },
+      { "type": "scholar", "label": null, "url": "scholar.google.com/citations?user=abc123" }
+    ]
+  },
+  "experience": [
+    {
+      "company": "University of Bristol",
+      "role": "Associate Professor",
+      "location": { "city": "Bristol", "region": null, "country": "United Kingdom" },
+      "dates": {
+        "start": { "raw": "Autumn 2021", "year": 2021, "month": null },
+        "end": { "raw": "present", "year": null, "month": null },
+        "isCurrent": true
+      },
+      "summary": "Lead the Convective Dynamics group; six postdocs and PhD students.",
+      "highlights": ["Principal investigator on NERC grant NE/X001234/1 (£1.2M, 2022-2026)."],
+      "technologies": []
+    },
+    {
+      "company": "Max Planck Institute for Meteorology",
+      "role": "Postdoctoral Researcher",
+      "location": { "city": "Hamburg", "region": null, "country": "Germany" },
+      "dates": {
+        "start": { "raw": "Spring '17", "year": 2017, "month": null },
+        "end": { "raw": "Summer 2021", "year": 2021, "month": null },
+        "isCurrent": false
+      },
+      "summary": null,
+      "highlights": ["Developed a stochastic convection parameterisation adopted in ICON-A."],
+      "technologies": ["Fortran", "Python", "NetCDF"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "ETH Zürich",
+      "degree": "PhD",
+      "field": "Atmospheric Physics",
+      "location": { "city": "Zürich", "region": null, "country": "Switzerland" },
+      "dates": {
+        "start": { "raw": "2013", "year": 2013, "month": null },
+        "end": { "raw": "2017", "year": 2017, "month": null },
+        "isCurrent": false
+      },
+      "grade": "summa cum laude",
+      "honors": ["ETH Medal for outstanding doctoral thesis"],
+      "highlights": ["Thesis: Organisation of tropical convection under idealised forcing."]
+    }
+  ],
+  "skills": [
+    { "category": null, "items": ["Numerical modelling", "Bayesian inference", "Fortran", "Python"] }
+  ],
+  "projects": [
+    {
+      "name": "CONVEX",
+      "description": "Community intercomparison of convection-permitting regional models.",
+      "url": "https://convex-project.example.org",
+      "dates": {
+        "start": { "raw": "2022", "year": 2022, "month": null },
+        "end": { "raw": null, "year": null, "month": null },
+        "isCurrent": true
+      },
+      "highlights": ["Coordinating 14 modelling groups across 9 countries."],
+      "technologies": []
+    }
+  ],
+  "certifications": [],
+  "publications": [
+    {
+      "title": "Stochastic representation of shallow-to-deep convective transition in a regional climate model",
+      "authors": ["Halvorsen, I.", "Meier, T.", "Okonkwo, A."],
+      "venue": "Journal of the Atmospheric Sciences",
+      "date": { "raw": "2024", "year": 2024, "month": null },
+      "doi": "10.1175/JAS-D-23-0142.1",
+      "url": null,
+      "citation": null
+    },
+    {
+      "title": "Mesoscale organisation and its imprint on precipitation extremes",
+      "authors": ["Meier, T.", "Halvorsen, I."],
+      "venue": "Geophysical Research Letters",
+      "date": { "raw": "March 2022", "year": 2022, "month": 3 },
+      "doi": null,
+      "url": "https://doi.example.org/10.1029/2021GL099999",
+      "citation": "Meier, T., & Halvorsen, I. (2022). Mesoscale organisation and its imprint on precipitation extremes. Geophys. Res. Lett., 49(6)."
+    }
+  ],
+  "awards": [
+    {
+      "title": "Young Scientist Award",
+      "issuer": "European Meteorological Society",
+      "date": { "raw": "2020", "year": 2020, "month": null },
+      "description": null
+    }
+  ],
+  "languages": [
+    { "name": "Norwegian", "proficiency": "native" },
+    { "name": "English", "proficiency": "fluent" },
+    { "name": "German", "proficiency": "professional" },
+    { "name": "French", "proficiency": "unspecified" }
+  ],
+  "volunteer": [
+    {
+      "organization": "Bristol Science Outreach",
+      "role": "Workshop lead",
+      "dates": {
+        "start": { "raw": "2022", "year": 2022, "month": null },
+        "end": { "raw": null, "year": null, "month": null },
+        "isCurrent": true
+      },
+      "highlights": ["Run termly climate workshops for state secondary schools."]
+    }
+  ]
+}

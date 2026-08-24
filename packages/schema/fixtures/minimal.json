@@ -1,0 +1,74 @@
+{
+  "basics": {
+    "name": "Dana Okafor",
+    "headline": "Backend Engineer",
+    "email": "dana@example.com",
+    "phone": "+1 (415) 555-0142",
+    "location": { "city": "Oakland", "region": "CA", "country": "USA" },
+    "summary": "Backend engineer focused on data pipelines and developer tooling.",
+    "links": [
+      { "type": "github", "label": "github.com/danaok", "url": "github.com/danaok" },
+      { "type": "linkedin", "label": null, "url": "https://www.linkedin.com/in/danaok" }
+    ]
+  },
+  "experience": [
+    {
+      "company": "Northwind Logistics",
+      "role": "Senior Backend Engineer",
+      "location": { "city": "Oakland", "region": "CA", "country": null },
+      "dates": {
+        "start": { "raw": "March 2021", "year": 2021, "month": 3 },
+        "end": { "raw": "Present", "year": null, "month": null },
+        "isCurrent": true
+      },
+      "summary": null,
+      "highlights": [
+        "Rebuilt the shipment ingestion pipeline, cutting median processing time from 42s to 3s.",
+        "Introduced contract tests across six services, eliminating a recurring class of deploy rollbacks."
+      ],
+      "technologies": ["Go", "PostgreSQL", "Kafka", "Terraform"]
+    },
+    {
+      "company": "Pallet Software",
+      "role": "Backend Engineer",
+      "location": { "city": "Remote", "region": null, "country": null },
+      "dates": {
+        "start": { "raw": "Jun 2018", "year": 2018, "month": 6 },
+        "end": { "raw": "Feb 2021", "year": 2021, "month": 2 },
+        "isCurrent": false
+      },
+      "summary": "Second engineer on a warehouse management product.",
+      "highlights": ["Owned the billing service from prototype through SOC 2 audit."],
+      "technologies": ["Python", "Django", "Redis"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of California, Davis",
+      "degree": "BSc",
+      "field": "Computer Science",
+      "location": { "city": "Davis", "region": "CA", "country": null },
+      "dates": {
+        "start": { "raw": "2014", "year": 2014, "month": null },
+        "end": { "raw": "2018", "year": 2018, "month": null },
+        "isCurrent": false
+      },
+      "grade": "3.7/4.0",
+      "honors": ["Dean's List, 2016-2018"],
+      "highlights": []
+    }
+  ],
+  "skills": [
+    { "category": "Languages", "items": ["Go", "Python", "TypeScript", "SQL"] },
+    { "category": "Infrastructure", "items": ["Kubernetes", "Terraform", "GCP"] }
+  ],
+  "projects": [],
+  "certifications": [],
+  "publications": [],
+  "awards": [],
+  "languages": [
+    { "name": "English", "proficiency": "native" },
+    { "name": "Yoruba", "proficiency": "fluent" }
+  ],
+  "volunteer": []
+}
